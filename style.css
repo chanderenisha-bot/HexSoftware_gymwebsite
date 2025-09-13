@@ -1,0 +1,59 @@
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+scroll-behavior: smooth;
+}
+
+header {
+background: #222;
+color: white;
+display: flex;
+justify-content: space-between;
+padding: 15px 30px;
+}
+
+header h1 { margin: 0; }
+
+nav a {
+color: white;
+text-decoration: none;
+margin: 0 10px;
+}
+
+.hero {
+color: black;
+text-align: center;
+padding: 100px 20px;
+}
+
+section {
+padding: 40px 20px;
+text-align: center;
+}
+
+.service-card, .plan {
+background:white;
+margin: 10px auto;
+padding: 20px;
+max-width: 300px;
+border-radius: 5px;
+}
+
+form {
+display: flex;
+flex-direction: column;
+max-width: 300px;
+margin: auto;
+}
+
+form input, form textarea, form button {
+margin: 8px 0;
+padding: 10px;
+}
+
+footer {
+text-align: center;
+background: #222;
+color: white;
+padding: 10px;
+}
